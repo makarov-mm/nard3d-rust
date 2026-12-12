@@ -5,7 +5,7 @@
 use crate::nardy::{POINTS, Position, Variant, flip, pips};
 use crate::random::Random;
 
-/// What a position is worth to the player to move: the chances of winning, of winning a gammon (марс) and of
+/// What a position is worth to the player to move: the chances of winning, of winning a gammon and of
 /// losing one.
 #[derive(Clone, Copy)]
 pub struct Value {

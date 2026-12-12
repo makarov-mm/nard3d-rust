@@ -151,7 +151,7 @@ pub fn legal_sequences(position: &Position, variant: Variant, roll: Roll, first_
     collect(position, variant, roll, first_move, false)
 }
 
-/// After the mover has borne off their last checker: 1, 2 for a gammon (марс), or 3 for a backgammon.
+/// After the mover has borne off their last checker: 1, 2 for a gammon, or 3 for a backgammon.
 pub fn win_points(position: &Position, variant: Variant) -> i32 {
     if position.off[1] > 0 {
         1
